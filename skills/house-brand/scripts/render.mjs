@@ -147,9 +147,10 @@ h1 em{font-style:normal}
 .stack{height:100%;display:flex;flex-direction:column;gap:3.4cqw;padding:7cqw}
 .stack.story{padding-top:12cqh;padding-bottom:16cqh}
 .stack .grow{min-height:0}
-.stack h1{font-size:${L === 'story' ? 11.5 : L === 'square' ? 8.4 : 9.6}cqw}
+.stack h1{font-size:${L === 'story' ? 11.5 : L === 'square' ? 10.5 : 9.6}cqw}
 .stack .body{font-size:${L === 'story' ? 4.8 : 3.9}cqw}
 .stack .lockup{font-size:5.4cqw}.stack .ex{font-size:2.6cqw}
+${L === 'square' ? '.stack{gap:2.6cqw;padding:6cqw}.stack .lockup{font-size:4.8cqw}.tasks{padding:2.6cqw;gap:1.2cqw}.tk{width:5cqw;height:5cqw}.stamp{font-size:2.4cqw;padding:1cqw 2cqw}.stack h1{line-height:.95}.task{padding:1.3cqw 3cqw;font-size:3.2cqw}.kicker{font-size:2.6cqw;padding:1cqw 2.2cqw}' : ''}
 .mk.big{width:40cqw;height:auto}
 .tasks{border-radius:5cqw;padding:3.4cqw;display:flex;flex-direction:column;gap:1.8cqw;transform:rotate(-2deg)}
 .task{display:flex;align-items:center;gap:3cqw;font-size:${L === 'square' ? 3.4 : 3.9}cqw;font-weight:500;border-radius:3cqw;padding:${L === 'square' ? 1.8 : 2.6}cqw 3.2cqw}
@@ -205,7 +206,7 @@ function pageHtml(s) {
   const dir = s.dir === 'rtl' ? ' dir="rtl"' : '';
   return `<!doctype html><html lang="${s.lang || 'en'}"${dir}><head><meta charset="utf-8"><title>${esc(s.id || s.layout)} · ${esc(name)}</title>
 <meta name="viewport" content="width=${W}">${fontLink}<style>${CSS(W, H, s.layout, sc.fg)}${highlight}</style></head>
-<body><main class="piece" style="background:${C[bg]}">${inner}</main></body></html>`;
+<body><main class="piece" style="background:${C[bg]}">${inner}</main><script>/* fit: shrink the headline until the piece fits its frame (no clipped footer) */(async()=>{await document.fonts.ready;const m=document.querySelector(".piece"),st=m&&m.querySelector(".stack:not(.story)"),h=st&&st.querySelector("h1");if(!h)return;let f=parseFloat(getComputedStyle(h).fontSize);const min=f*.72;while(st.scrollHeight>m.clientHeight+1&&f>min){f-=2;h.style.fontSize=f+"px";}})();</script></body></html>`;
 }
 
 // ---------- write ----------
@@ -238,8 +239,8 @@ if (flag('--png')) {
       for (const { file, slug, size: [W, H] } of written) {
         const page = await browser.newPage({ viewport: { width: W, height: H } });
         await page.goto('file://' + join(outDir, file));
-        await page.waitForTimeout(400);
         await page.evaluate(() => document.fonts.ready);
+        await page.waitForTimeout(400);
         await page.screenshot({ path: join(outDir, `${slug}.png`) });
         await page.close();
       }

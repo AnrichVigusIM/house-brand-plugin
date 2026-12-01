@@ -87,7 +87,7 @@ One object, or an array for a series or carousel.
 ```
 
 - `layout`: `square`, `portrait`, `story`, `landscape`, `banner` (LinkedIn company), `banner-personal`, `slide`, `hero`. Sizes in `references/formats.md`.
-- `background`: `cobalt`, `chalk`, `blush`, `sky`, `lemon`, `graphite`. Text colours follow automatically.
+- `background`: `cobalt`, `chalk`, `blush`, `sky`, `lemon`, `graphite`. Text colours follow automatically. For a single `square` post, default to `lemon` unless the series needs another colour.
 - `*asterisks*` mark the one highlight phrase.
 - Only `layout` and `headline` are required. Leave out what you don't need. `tasks` adds the "Example tasks" label automatically; set `"exampleLabel": false` only if the tasks are real and confirmed.
 - For Hebrew, set `"dir": "rtl", "lang": "he"` and flag that Hebrew falls back to Rubik (proposal).

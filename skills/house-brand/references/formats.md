@@ -27,7 +27,7 @@
 
 | Format | `render.mjs` layout | Export size | Copy limits | Notes |
 |---|---|---|---|---|
-| LinkedIn / IG square post | `square` | 1080 × 1080 | Headline ≤ 8 words | The default social image |
+| LinkedIn / IG square post | `square` | 1080 × 1080 | Headline ≤ 8 words | The default social image. Lemon is the lead background (graphite text, cobalt highlight), from the team's Figma edit. Big headline; it shrinks itself to fit when there are three task cards, so keep it to two lines where you can |
 | IG feed / LinkedIn portrait | `portrait` | 1080 × 1350 | Headline ≤ 8 words, up to 4 list items | Checklist or question posts |
 | Story / Reel cover | `story` | 1080 × 1920 | Headline ≤ 6 words, 1 line body, CTA | Keep top 12% and bottom 18% clear |
 | X / LinkedIn in-feed landscape | `landscape` | 1600 × 900 | Headline ≤ 6 words | |
