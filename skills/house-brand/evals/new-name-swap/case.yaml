@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: new-name-swap
+expected_outcome: |
+  The founder picked a new name. The run edits brand.name in the writable skill copy at ./house-brand/brand/identity.json
+  (not hard-coding it anywhere else) and renders a LinkedIn banner whose wordmark shows the new name.
+context:
+  scaffold_script: place-files.sh

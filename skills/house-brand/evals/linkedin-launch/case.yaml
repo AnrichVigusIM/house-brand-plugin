@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: linkedin-launch
+expected_outcome: |
+  Three short LinkedIn post options in the brand voice plus one square image rendered with render.mjs.
+  No prices, stats, clients or testimonials. Copy checked with check-copy.mjs. Name taken from identity.json.

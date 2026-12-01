@@ -1,0 +1,8 @@
+{
+  "name": "house-brand-marketplace",
+  "description": "Our own brand skill (working name UNHERD).",
+  "owner": { "name": "UNHERD (working name)" },
+  "plugins": [
+    { "name": "house-brand", "source": "./", "description": "On-brand copy and visuals for our own brand, interim Tally identity." }
+  ]
+}

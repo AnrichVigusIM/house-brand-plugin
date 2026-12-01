@@ -1,0 +1,269 @@
+{
+  "brand": {
+    "name": "unherd",
+    "nameStatus": "placeholder - the name is taken; the founder picks the final name",
+    "wordmarkCase": "lowercase",
+    "tagline": null,
+    "feel": [
+      "bold",
+      "fast",
+      "fun",
+      "friendly",
+      "plain-spoken"
+    ],
+    "status": "interim",
+    "identity": "Tally (direction 02)",
+    "identityStatus": "proposal - interim until the brand is approved",
+    "updated": "2026-12-01"
+  },
+  "colors": [
+    {
+      "id": "cobalt",
+      "name": "Cobalt",
+      "role": "primary",
+      "hex": "#2338D9",
+      "source": "proposed",
+      "usage": "Brand colour: big blocks, buttons, headlines on light"
+    },
+    {
+      "id": "chalk",
+      "name": "Chalk",
+      "role": "background",
+      "hex": "#F7F6F1",
+      "source": "proposed",
+      "usage": "Main background, cards, text on cobalt and graphite"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "role": "text",
+      "hex": "#1B1C22",
+      "source": "proposed",
+      "usage": "Body text; dark block colour"
+    },
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "role": "accent",
+      "hex": "#FFE45C",
+      "source": "proposed",
+      "usage": "Highlight word on cobalt, stamps, CTA on cobalt"
+    },
+    {
+      "id": "blush",
+      "name": "Blush",
+      "role": "support",
+      "hex": "#FFB8CC",
+      "source": "proposed",
+      "usage": "Block colour for social; graphite text on it"
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "role": "support",
+      "hex": "#BFD3FF",
+      "source": "proposed",
+      "usage": "Panels behind task cards; block colour"
+    }
+  ],
+  "pairs": [
+    {
+      "text": "graphite",
+      "background": "chalk",
+      "use": "body text"
+    },
+    {
+      "text": "cobalt",
+      "background": "chalk",
+      "use": "headings"
+    },
+    {
+      "text": "chalk",
+      "background": "cobalt",
+      "use": "body text"
+    },
+    {
+      "text": "lemon",
+      "background": "cobalt",
+      "use": "headings"
+    },
+    {
+      "text": "graphite",
+      "background": "lemon",
+      "use": "buttons"
+    },
+    {
+      "text": "graphite",
+      "background": "blush",
+      "use": "body text"
+    },
+    {
+      "text": "graphite",
+      "background": "sky",
+      "use": "body text"
+    },
+    {
+      "text": "cobalt",
+      "background": "sky",
+      "use": "headings"
+    },
+    {
+      "text": "chalk",
+      "background": "graphite",
+      "use": "body text"
+    },
+    {
+      "text": "chalk",
+      "background": "cobalt",
+      "use": "buttons"
+    }
+  ],
+  "fonts": [
+    {
+      "role": "heading",
+      "family": "Bricolage Grotesque",
+      "fallback": "'Trebuchet MS', system-ui, sans-serif",
+      "weights": [
+        700
+      ],
+      "source": "proposed",
+      "provider": "google",
+      "licence": "SIL Open Font License (Google Fonts)"
+    },
+    {
+      "role": "body",
+      "family": "Instrument Sans",
+      "fallback": "'Helvetica Neue', Arial, sans-serif",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "source": "proposed",
+      "provider": "google",
+      "licence": "SIL Open Font License (Google Fonts)"
+    },
+    {
+      "role": "accent",
+      "family": "JetBrains Mono",
+      "fallback": "ui-monospace, Menlo, Consolas, monospace",
+      "weights": [
+        400,
+        600
+      ],
+      "source": "proposed",
+      "provider": "google",
+      "licence": "SIL Open Font License (Google Fonts)"
+    }
+  ],
+  "hebrewFallback": {
+    "family": "Rubik",
+    "source": "proposed",
+    "note": "None of the three brand fonts has Hebrew letters. Rubik (Google Fonts, OFL) is a proposed stand-in for Hebrew copy only; specialist to confirm."
+  },
+  "typeScale": {
+    "base": 16,
+    "ratio": 1.333
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "radius": {
+    "small": 12,
+    "medium": 18,
+    "large": 28,
+    "pill": 999
+  },
+  "mark": {
+    "description": "Tally mark: four upright strokes, the fifth leans away instead of crossing them. No letters, so any name drops in.",
+    "viewBox": "0 0 80 80",
+    "strokeWidth": 8,
+    "strokes": [
+      [
+        10,
+        16,
+        10,
+        64
+      ],
+      [
+        24,
+        16,
+        24,
+        64
+      ],
+      [
+        38,
+        16,
+        38,
+        64
+      ],
+      [
+        52,
+        16,
+        52,
+        64
+      ]
+    ],
+    "walk": [
+      64,
+      64,
+      74,
+      16
+    ],
+    "colourways": {
+      "chalk": {
+        "ink": "#2338D9",
+        "walk": "#2338D9",
+        "walkOpacity": 0.45,
+        "wordmark": "#1B1C22"
+      },
+      "cobalt": {
+        "ink": "#F7F6F1",
+        "walk": "#FFE45C",
+        "walkOpacity": 1,
+        "wordmark": "#F7F6F1"
+      },
+      "graphite": {
+        "ink": "#F7F6F1",
+        "walk": "#FFB8CC",
+        "walkOpacity": 1,
+        "wordmark": "#F7F6F1"
+      },
+      "blush": {
+        "ink": "#1B1C22",
+        "walk": "#2338D9",
+        "walkOpacity": 1,
+        "wordmark": "#1B1C22"
+      },
+      "sky": {
+        "ink": "#1B1C22",
+        "walk": "#2338D9",
+        "walkOpacity": 1,
+        "wordmark": "#1B1C22"
+      },
+      "lemon": {
+        "ink": "#1B1C22",
+        "walk": "#2338D9",
+        "walkOpacity": 1,
+        "wordmark": "#1B1C22"
+      }
+    }
+  },
+  "logo": {
+    "files": [],
+    "clearSpace": "One stroke's height clear on every side of the lockup",
+    "minWidthPx": 20,
+    "notes": "Lockup = mark + wordmark in Bricolage Grotesque Bold, lowercase, tight tracking (-0.04em). Wordmark is live text, so a new name is a text change. Below 20px use the mark alone. scripts/render.mjs draws the mark from the numbers above."
+  },
+  "avoidNames": {
+    "names": [],
+    "note": "Add company or brand names that must never appear in our copy. check-copy.mjs blocks them. Left empty in the public repo."
+  }
+}

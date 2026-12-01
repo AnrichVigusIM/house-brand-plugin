@@ -1,0 +1,37 @@
+/* unherd brand tokens. Generated from tokens.json by build-kit.mjs. Do not edit by hand. */
+:root {
+  --color-cobalt: #2338D9; /* proposed */
+  --color-chalk: #F7F6F1; /* proposed */
+  --color-graphite: #1B1C22; /* proposed */
+  --color-lemon: #FFE45C; /* proposed */
+  --color-blush: #FFB8CC; /* proposed */
+  --color-sky: #BFD3FF; /* proposed */
+  --color-role-primary: var(--color-cobalt);
+  --color-role-background: var(--color-chalk);
+  --color-role-text: var(--color-graphite);
+  --color-role-accent: var(--color-lemon);
+  --color-role-support: var(--color-blush);
+  --font-heading: "Bricolage Grotesque", 'Trebuchet MS', system-ui, sans-serif;
+  --font-body: "Instrument Sans", 'Helvetica Neue', Arial, sans-serif;
+  --font-accent: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+  --text-small: 0.75rem; /* 12px */
+  --text-body: 1rem; /* 16px */
+  --text-h6: 1.33125rem; /* 21.3px */
+  --text-h5: 1.775rem; /* 28.4px */
+  --text-h4: 2.36875rem; /* 37.9px */
+  --text-h3: 3.15625rem; /* 50.5px */
+  --text-h2: 4.20625rem; /* 67.3px */
+  --text-h1: 5.6125rem; /* 89.8px */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --radius-small: 12px;
+  --radius-medium: 18px;
+  --radius-large: 28px;
+  --radius-pill: 999px;
+}
