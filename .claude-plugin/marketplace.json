@@ -3,6 +3,6 @@
   "description": "Our own brand skill (working name UNHERD).",
   "owner": { "name": "UNHERD (working name)" },
   "plugins": [
-    { "name": "house-brand", "source": "./", "description": "On-brand copy and visuals for our own brand, interim Tally identity." }
+    { "name": "house-brand", "version": "0.1.1", "source": "./", "description": "On-brand copy and visuals for our own brand, interim Tally identity." }
   ]
 }

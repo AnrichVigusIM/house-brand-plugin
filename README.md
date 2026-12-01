@@ -35,7 +35,12 @@ You need access to this private repo (accept the GitHub invite first).
 
 **Claude desktop app / claude.ai:** download this repo as a zip, zip just the `skills/house-brand` folder, and upload it under Settings > Capabilities > Skills.
 
-**Updating:** `/plugin marketplace update house-brand-marketplace` picks up new pushes.
+**Updating:** `/plugin marketplace update house-brand-marketplace` picks up new pushes. If you installed the ZIP in the Claude app instead, download the new ZIP and upload it again (remove the old skill first).
+
+## Versions
+
+- **0.1.1**: square post uses lemon as the lead background, with a bigger headline that shrinks to fit.
+- **0.1.0**: first version, interim Tally identity.
 
 ## What to look out for when testing
 
